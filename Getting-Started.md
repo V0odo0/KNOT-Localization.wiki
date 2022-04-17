@@ -27,7 +27,7 @@ Select newly created language and add `Asset` in `Item Collection Providers` lis
 
 ![gs_6](https://user-images.githubusercontent.com/10213769/163725557-fe092b1d-0fe6-49f1-a96f-30820cadbdd7.png)
 
-### Adding Text Keys
+### Adding Text Key
 
 Open `Texts` tab and create new `Key`.
 

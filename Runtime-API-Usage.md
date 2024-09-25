@@ -21,21 +21,22 @@ KnotLocalization.Manager.StateChanged += state =>
 ### Getting Text Value
 
 ```c#
+string myLocalizedText = "myKey".Localize();
+
+//or
+
 string myLocalizedText = KnotLocalization.GetText("myKey");
-```
 
-or
+//or
 
-```c#
 string myLocalizedText = KnotLocalization.Manager.GetTextValue("myKey").Value;
-```
 
-or
+//or
 
-```c#
 KnotTextKeyReference myKeyRef = new KnotTextKeyReference("myKey");
 string myLocalizedText = myKeyRef.Value;
 ```
+
 
 ### Subscribing to Text Updated callback
 

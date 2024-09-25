@@ -7,9 +7,10 @@ Metadata can be part of three scopes:
 
 > Editor-only Metadata will not be included in build
 
-## Custom Metadata
+## Implementing your own Metadata
 You can define your own custom Metadata class by implementing `IKnotMetadata` interface.
 
+Example:
 ```C#
 [Serializable]
 [KnotMetadataInfo("Prefix", KnotMetadataInfoAttribute.MetadataScope.Text, AllowMultipleInstances = true)]
@@ -41,4 +42,7 @@ public class KnotPrefixMetadata : IKnotTextFormatterMetadata
 }
 ```
 
+> [!NOTE]
 > Custom IKnotMetadata implementation should have no constructor or at least one public constructor without arguments.
+>
+> If you decide to remove, change the name, namespace or assembly of custom class you will get serialization error and possibly lose data. As a temporary solution, add ```[MovedFrom(false, null, "OldNamespaceName", "OldClassName")]``` attribute to your class before making those changes.

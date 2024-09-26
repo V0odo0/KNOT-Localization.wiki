@@ -4,8 +4,8 @@ Download and import package. `KnotProjectSettings` asset will be created under y
 
 ### Creating Database
 
-Open `Tools/KNOT Localization/Database Editor` window and create new `Database` asset as suggested.
-> You can also create new Database via `Create/KNOT Localization/Database` project window context menu 
+Open `Tools/KNOT/Localization/Database Editor` window and create new `Database` asset as suggested.
+> You can also create new Database via `Create/KNOT/Localization/Database` project window context menu 
 
 Mark your Database as Default in `Edit/Project Settings/KNOT/Localization`
 

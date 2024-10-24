@@ -46,3 +46,24 @@ public class KnotPrefixMetadata : IKnotTextFormatterMetadata
 > Custom IKnotMetadata implementation should have no constructor or at least one public constructor without arguments.
 >
 > If you decide to remove, change the name, namespace or assembly of custom class you will get serialization error and possibly lose data. As a temporary solution, add ```[MovedFrom(false, null, "OldNamespaceName", "OldClassName")]``` attribute to your class before making those changes.
+
+## Runtime Text Formatter example
+
+```C#
+[Serializable]
+public class PlayerNameFormatter : IKnotTextFormatterMetadata
+{
+    public string Placeholder;
+
+    public object Clone() => new PlayerNameFormatter();
+    
+    public void Format(StringBuilder sb, CultureInfo cultureInfo)
+    {
+        sb.Replace(Placeholder, MyGameManager.Instance.GetPlayerName());
+    }
+}
+```
+
+![image](https://github.com/user-attachments/assets/3fe010fd-dc6c-4bec-8232-855344ff7b4b)
+
+![image](https://github.com/user-attachments/assets/dadbc732-9582-4028-997e-41d7533556c8)

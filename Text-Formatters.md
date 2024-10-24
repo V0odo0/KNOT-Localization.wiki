@@ -11,11 +11,10 @@ public class PlayerNameFormatter : IKnotTextFormatterMetadata
         sb.Replace(Placeholder, MyGameManager.Instance.GetPlayerName());
     }
 }
+```
 
 ![image](https://github.com/user-attachments/assets/3fe010fd-dc6c-4bec-8232-855344ff7b4b)
+
 ![image](https://github.com/user-attachments/assets/dadbc732-9582-4028-997e-41d7533556c8)
 
 
-
-
-```

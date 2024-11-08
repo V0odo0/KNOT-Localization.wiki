@@ -37,6 +37,17 @@ KnotTextKeyReference myKeyRef = new KnotTextKeyReference("myKey");
 string myLocalizedText = myKeyRef.Value;
 ```
 
+### Plural Forms
+
+You can add plural form for any Text Key by adding `.PluralForm` at the end of the Key name. 
+
+```C#
+// Items.Apple = Apple
+// Items.Apple.Many = Apples
+
+var appleWithPluralForm = "Items.Apple".Localize(KnotPluralForm.Many); //Apples
+```
+
 
 ### Subscribing to Text Updated callback
 

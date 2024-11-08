@@ -48,3 +48,7 @@ Assign previously created Key to `Key Reference` field.
 ![gs_14](https://user-images.githubusercontent.com/10213769/163725913-4ebd0f86-115a-4082-b1aa-840d3d48d11b.png)
 
 Hit `Play`.
+
+### Scripting Define Symbols
+
+* `KNOT_LOCALIZATION_DISABLE_EXTENSIONS` Disable type extensions like string.Localize

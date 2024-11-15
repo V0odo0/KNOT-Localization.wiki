@@ -1,6 +1,8 @@
-Recommendations for maintaining data integrity when switching to/from another localization system.
+Recommendations for long-term projects to maintain data integrity when switching to/from another localization system.
 
-Create a wrapper class that inherits from `KnotTextKeyReference` or `KnotAssetKeyReference`.
+## Use your own wrappers
+
+1. Create a wrapper class that inherits from `KnotTextKeyReference` or `KnotAssetKeyReference`. That way, you no longer need to directly use `KNOT.Localization` classes and define `using KNOT.Localization` namespace in your code.
 ```C#
 [Serializable]
 public class TextKeyReference : KnotTextKeyReference
@@ -19,7 +21,19 @@ public class TextKeyReference
 }
 ```
 
-For getting localized values in code use `string.Localize` extension methods instead of directly calling `KnotLocalization.GetText`.
+2. Create and use your own component scripts that inherits from `KnotLocalized*` components.
+
+```C#
+public class MyLocalizedTextComponent : KnotLocalizedTextMeshProUGUI
+{
+    
+}
+```
+
+![image](https://github.com/user-attachments/assets/fab73633-cb54-4e6e-a2fa-e3307daa2160)
+
+
+3. For getting localized values in code use `string.Localize` extension methods instead of directly calling `KnotLocalization.GetText`.
 
 ```C#
 Debug.Log("UI.Start".Localize());

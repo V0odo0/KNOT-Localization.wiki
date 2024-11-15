@@ -30,6 +30,21 @@ public class MyLocalizedTextComponent : KnotLocalizedTextMeshProUGUI
 }
 ```
 
+```C#
+public class MyLocalizedTextComponent : KnotLocalizedTextMeshProUGUI, ISerializationCallbackReceiver
+{
+    [SerializeField, HideInInspector] private string _backupKey;
+
+    public void OnBeforeSerialize() { }
+
+    public void OnAfterDeserialize()
+    {
+        //Backup KeyReference.Key to local field before removing KnotLocalizedTextMeshProUGUI inheritance
+        _backupKey = this.KeyReference.Key;
+    }
+}
+```
+
 ![image](https://github.com/user-attachments/assets/fab73633-cb54-4e6e-a2fa-e3307daa2160)
 
 
